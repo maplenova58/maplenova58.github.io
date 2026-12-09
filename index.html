@@ -1,0 +1,880 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>五一妖精漫画 | 国产奇幻国漫的都市治愈新篇章</title>
+<meta name="description" content="五一妖精漫画是聚焦都市奇幻题材的原创国漫品牌，以妖精与人类共处的生活寓言为内核，持续推出短篇与连载，为读者提供轻快治愈的阅读体验。">
+<meta name="keywords" content="五一妖精漫画,国漫,都市奇幻,原创漫画,治愈漫画,妖精故事">
+<meta name="theme-color" content="#2d3a8c">
+<link rel="canonical" href="https://www.wuyiyaojing-manhua.com/">
+<meta property="og:title" content="五一妖精漫画 | 都市奇幻国漫新表达">
+<meta property="og:description" content="妖精与人类共处的城市寓言，五一妖精漫画以轻快画风与治愈叙述，陪伴每一个忙碌的都市读者。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "五一妖精漫画",
+  "url": "https://www.wuyiyaojing-manhua.com/",
+  "description": "五一妖精漫画是专注于都市奇幻与治愈题材的原创国漫品牌，创作短篇与连载作品。",
+  "foundingDate": "2021-05-01",
+  "sameAs": [
+    "https://www.weibo.com/",
+    "https://www.bilibili.com/"
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2d3a8c;
+  --brand-2:#4f63d2;
+  --accent:#f2a83b;
+  --accent-soft:#ffe7bf;
+  --ink:#1e2336;
+  --ink-soft:#4a5169;
+  --line:#dfe3ef;
+  --paper:#f6f7fc;
+  --card:#ffffff;
+  --ok:#2f9e7a;
+  --shadow:0 12px 32px rgba(45,58,140,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:#fff;padding:10px 16px;border-radius:10px;z-index:99;box-shadow:var(--shadow);}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(246,247,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.1rem;letter-spacing:.03em;color:var(--ink);}
+.logo:hover{text-decoration:none;color:var(--ink);}
+.logo .dot{
+  width:34px;height:34px;border-radius:11px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+  box-shadow:0 6px 16px rgba(45,58,140,.32);
+}
+nav.main{display:flex;gap:.3rem;flex-wrap:wrap;}
+nav.main a{
+  padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);font-weight:500;
+  transition:background .25s,color .25s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:#e9ecfa;color:var(--brand);text-decoration:none;}
+nav.main a.active{background:var(--brand);color:#fff;}
+.burger{
+  display:none;border:1px solid var(--line);background:var(--card);border-radius:12px;
+  padding:.5rem .7rem;font-size:1rem;cursor:pointer;color:var(--ink);
+}
+.search-mini{display:flex;align-items:center;gap:.4rem;}
+.search-mini input{
+  border:1px solid var(--line);border-radius:999px;padding:.42rem .9rem;font-size:.9rem;
+  background:var(--card);width:170px;color:var(--ink);transition:border-color .2s,width .25s;
+}
+.search-mini input:focus{outline:none;border-color:var(--brand-2);width:200px;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 18%,rgba(242,168,59,.20),transparent 46%),
+    radial-gradient(circle at 12% 78%,rgba(79,99,210,.22),transparent 52%),
+    linear-gradient(160deg,#eef1fc,#f7f8fd 55%,#fdf6ea);
+  border-bottom:1px solid var(--line);
+}
+.hero .wrap{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;
+  padding:clamp(2.4rem,6vw,4.6rem) 0;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.4vw,3.2rem);line-height:1.24;margin:.4rem 0 1rem;letter-spacing:.01em;
+  color:var(--ink);
+}
+.hero h1 em{
+  font-style:normal;
+  background:linear-gradient(90deg,var(--brand) 0%,var(--brand-2) 45%,var(--accent) 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);color:var(--ink-soft);max-width:34em;margin:0 0 1.5rem;}
+.tagrow{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem;}
+.tag{
+  font-size:.82rem;padding:.3rem .8rem;border-radius:999px;
+  background:#fff;border:1px solid var(--line);color:var(--ink-soft);
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border:none;cursor:pointer;font-family:inherit;font-size:.95rem;font-weight:600;
+  padding:.78rem 1.5rem;border-radius:999px;transition:transform .2s,box-shadow .25s,background .25s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(45,58,140,.28);}
+.btn-primary:hover{background:var(--brand-2);transform:translateY(-2px);text-decoration:none;color:#fff;}
+.btn-ghost{background:#fff;color:var(--brand);border:1px solid var(--line);}
+.btn-ghost:hover{border-color:var(--brand-2);transform:translateY(-2px);text-decoration:none;}
+.btn-ghost[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:#7a4c05;}
+
+.hero-art{position:relative;}
+.hero-art img{
+  border-radius:26px;box-shadow:0 24px 60px rgba(45,58,140,.22);
+  aspect-ratio:4/5;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;bottom:-16px;left:-12px;background:#fff;border-radius:16px;
+  padding:.7rem 1rem;box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-soft);
+  border:1px solid var(--line);
+}
+.hero-badge strong{display:block;color:var(--brand);font-size:1.15rem;}
+
+/* Section 通用 */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.sec-head{max-width:46rem;margin-bottom:2.2rem;}
+.kicker{
+  display:inline-block;font-size:.78rem;letter-spacing:.18em;font-weight:700;
+  color:var(--brand-2);text-transform:uppercase;margin-bottom:.5rem;
+}
+h2{font-size:clamp(1.45rem,2.6vw,2.05rem);margin:.1rem 0 .8rem;line-height:1.32;}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem);margin:.2rem 0 .5rem;line-height:1.45;}
+.sec-head p{color:var(--ink-soft);margin:0;}
+
+/* 数据条 */
+.stats{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;
+  margin-top:2rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;box-shadow:0 4px 14px rgba(45,58,140,.06);
+}
+.stat b{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:var(--brand);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-soft);}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:0 4px 14px rgba(45,58,140,.06);
+  transition:transform .28s ease,box-shadow .28s ease,border-color .28s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#c9d1f2;}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;gap:.5rem;}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.94rem;}
+.card-meta{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.78rem;color:var(--brand-2);font-weight:600;margin-top:auto;padding-top:.5rem;}
+.chip{background:#eef1fc;border-radius:999px;padding:.12rem .6rem;color:var(--brand);font-weight:600;}
+
+/* 作品/栏目列表 */
+.list{display:grid;gap:1rem;}
+.item{
+  display:grid;grid-template-columns:96px 1fr auto;gap:1.1rem;align-items:center;
+  background:var(--card);border:1px solid var(--line);border-radius:16px;padding:.9rem 1.1rem;
+  transition:border-color .25s,box-shadow .25s;
+}
+.item:hover{border-color:#c9d1f2;box-shadow:0 8px 20px rgba(45,58,140,.08);}
+.item img{width:96px;height:96px;object-fit:cover;border-radius:12px;}
+.item .ititle{font-weight:700;color:var(--ink);margin:0 0 .25rem;}
+.item .itxt{margin:0;font-size:.9rem;color:var(--ink-soft);}
+.badge{
+  font-size:.76rem;font-weight:700;padding:.25rem .7rem;border-radius:999px;
+  background:var(--accent-soft);color:#7a4c05;white-space:nowrap;
+}
+.badge.ok{background:#dff4ec;color:#1d7256;}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+.filters button{
+  font-family:inherit;font-size:.88rem;cursor:pointer;
+  padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-soft);transition:all .22s;
+}
+.filters button:hover{border-color:var(--brand-2);color:var(--brand);}
+.filters button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty-hint{color:var(--ink-soft);font-size:.92rem;padding:1rem 0;display:none;}
+
+/* 时间线 */
+.timeline{position:relative;margin-top:1rem;padding-left:1.6rem;border-left:2px dashed #c8d0ee;}
+.tl{position:relative;padding:0 0 1.8rem 0;}
+.tl::before{
+  content:"";position:absolute;left:-2.05rem;top:.45rem;width:13px;height:13px;border-radius:50%;
+  background:var(--brand);box-shadow:0 0 0 4px #e5e9fb;
+}
+.tl b{color:var(--brand);display:block;font-size:.9rem;letter-spacing:.05em;}
+.tl p{margin:.2rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+
+/* 人物 */
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.person{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;text-align:center;transition:transform .25s,box-shadow .25s;
+}
+.person:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.person img{
+  width:88px;height:88px;border-radius:50%;object-fit:cover;margin:0 auto .8rem;
+  border:3px solid #e5e9fb;
+}
+.person .role{font-size:.82rem;color:var(--brand-2);font-weight:700;letter-spacing:.06em;}
+.person p{font-size:.9rem;color:var(--ink-soft);margin:.5rem 0 0;}
+
+/* FAQ */
+.faq{border-top:1px solid var(--line);}
+.faq-item{border-bottom:1px solid var(--line);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  padding:1.1rem .2rem;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand);}
+.faq-q .ic{color:var(--brand-2);font-weight:700;transition:transform .25s;display:inline-block;}
+.faq-q[aria-expanded="true"] .ic{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{margin:0 0 1.1rem;color:var(--ink-soft);font-size:.94rem;}
+
+/* CTA / 投稿 */
+.cta{
+  background:linear-gradient(135deg,#2d3a8c,#4f63d2 55%,#f2a83b 140%);
+  color:#fff;border-radius:24px;padding:clamp(2rem,5vw,3.4rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:0 20px 50px rgba(45,58,140,.28);
+}
+.cta h2{color:#fff;margin-top:0;}
+.cta p{color:#e6e9ff;margin:0 0 1.4rem;}
+.cta .btn-white{background:#fff;color:var(--brand);}
+.cta .btn-white:hover{background:#ffe7bf;color:#7a4c05;transform:translateY(-2px);text-decoration:none;}
+.cta ul{margin:0;padding-left:1.1rem;color:#e6e9ff;font-size:.92rem;}
+.cta li{margin-bottom:.4rem;}
+
+/* 页脚 */
+footer.site{
+  background:#1c2244;color:#c3c9e6;padding:3rem 0 1.6rem;margin-top:3rem;
+}
+footer.site a{color:#dfe3f7;}
+footer.site a:hover{color:#fff;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+footer h4{color:#fff;font-size:.95rem;margin:.2rem 0 .8rem;letter-spacing:.05em;}
+footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+footer li{margin-bottom:.45rem;}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.2rem;
+  font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:#9aa3cd;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,26px);
+  background:#1c2244;color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 回顶 */
+.totop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(45,58,140,.35);opacity:0;visibility:hidden;
+  transition:opacity .3s,visibility .3s,transform .25s;z-index:150;
+}
+.totop.show{opacity:1;visibility:visible;}
+.totop:hover{transform:translateY(-3px);background:var(--brand-2);}
+
+/* 弹窗 */
+.modal{
+  position:fixed;inset:0;background:rgba(20,25,55,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:300;
+}
+.modal.open{display:flex;}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;padding:1.8rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:86vh;overflow:auto;
+}
+.modal-box h3{margin-top:0;}
+.modal-box p,.modal-box label{color:var(--ink-soft);font-size:.92rem;}
+.modal-box input,.modal-box textarea{
+  width:100%;font-family:inherit;font-size:.92rem;padding:.6rem .8rem;border-radius:10px;
+  border:1px solid var(--line);margin:.3rem 0 .9rem;color:var(--ink);
+}
+.modal-close{
+  float:right;background:#eef1fc;border:none;border-radius:50%;width:32px;height:32px;
+  cursor:pointer;color:var(--brand);font-size:1rem;
+}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:2rem;}
+  .hero-art{max-width:460px;margin:0 auto;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .people{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media(max-width:768px){
+  .bar{flex-wrap:wrap;}
+  nav.main{
+    display:none;width:100%;flex-direction:column;gap:.2rem;
+    padding:.6rem 0 .4rem;border-top:1px solid var(--line);margin-top:.5rem;
+  }
+  nav.main.open{display:flex;}
+  nav.main a{padding:.6rem .8rem;}
+  .burger{display:inline-block;}
+  .search-mini{margin-left:auto;}
+  .search-mini input{width:130px;}
+  .search-mini input:focus{width:150px;}
+  .grid-3,.grid-2,.people{grid-template-columns:1fr;}
+  .stats{grid-template-columns:1fr 1fr;}
+  .item{grid-template-columns:72px 1fr;}
+  .item img{width:72px;height:72px;}
+  .badge{grid-column:2;justify-self:start;}
+  .foot-grid{grid-template-columns:1fr;}
+  .hero-badge{position:static;margin-top:1rem;display:inline-block;}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="五一妖精漫画 首页">
+      <span class="dot" aria-hidden="true">妖</span>
+      <span>五一妖精漫画</span>
+    </a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">☰ 菜单</button>
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#works">作品</a>
+      <a href="#world">世界观</a>
+      <a href="#authors">创作者</a>
+      <a href="#news">动态</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="search-mini">
+      <label for="siteSearch" class="skip">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索作品关键词" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="kicker">都市奇幻 · 原创国漫</span>
+        <h1>五一妖精漫画</h1>
+        <p class="lead">当妖精走进写字楼与老街巷，城市就多了一层温柔的滤镜。五一妖精漫画以“节日、日常、奇遇”为创作母题，用轻快的分镜讲述妖精与人类彼此照亮的细小故事，让每一次翻页都像在五一假期里偷得半日闲。</p>
+        <div class="tagrow">
+          <span class="tag">都市治愈</span>
+          <span class="tag">短篇合集</span>
+          <span class="tag">连载新章</span>
+          <span class="tag">国风新绘</span>
+          <span class="tag">青年向</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">查看作品库</a>
+          <button class="btn btn-ghost" id="favBtn" aria-pressed="false">♡ 收藏本站</button>
+          <button class="btn btn-ghost" id="copyBtn">复制链接</button>
+        </div>
+        <p style="font-size:.82rem;color:#6b7290;margin-top:1rem;">建议阅读设备：手机竖屏优先，平板与桌面端自动切换双栏。</p>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1519638399535-1b036603ac77?auto=format&fit=crop&w=900&q=80" alt="五一妖精漫画主视觉：夜晚城市灯火下阅读漫画的少女插画场景" loading="eager" width="900" height="1125">
+        <div class="hero-badge">
+          <strong>120+</strong>
+          原创短篇与连载章节
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 品牌概况 -->
+  <section id="about" aria-labelledby="about-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">品牌自述</span>
+        <h2 id="about-h">把妖精请进日常生活，是五一妖精漫画的起点</h2>
+        <p>五一妖精漫画成立于 2021 年五一劳动节，名字里的“五一”既是一个节日的纪念，也代表着“五个一”：一组角色、一段日常、一次相遇、一个秘密、一句好好生活。团队希望用妖精题材承载普通人的情绪，让奇幻不止于热血战斗，也能落在通勤地铁、深夜便利店和周末公园长椅上。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80" alt="五一妖精漫画创作桌面：摊开的速写本与彩笔，对应短篇创作流程" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>轻灵画风</h3>
+            <p>线条克制、色彩通透，用大色块与留白塑造呼吸感。每个故事控制在 16 至 40 页之间，适合通勤或睡前一次读完。</p>
+            <div class="card-meta"><span class="chip">分镜语言</span><span class="chip">色彩研究</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=80" alt="五一妖精漫画编辑室内的书架与剧本讨论场景，体现故事打磨过程" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>生活取材</h3>
+            <p>编剧组每月整理读者来信与城市观察笔记，把加班、搬家、相亲、养猫等真实体验转译成妖精视角，让荒诞与温柔同时成立。</p>
+            <div class="card-meta"><span class="chip">剧本工坊</span><span class="chip">读者共创</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="五一妖精漫画团队围坐讨论新章节的画面，对应品牌协作方式" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>稳定更新</h3>
+            <p>主连载每周两更，短篇合集每月一期。编辑部承诺所有已发布章节长期可读，不做付费墙式删减，让新读者随时能补完剧情。</p>
+            <div class="card-meta"><span class="chip">周更节奏</span><span class="chip">长期可读</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>120+</b><span>已上线章节与短篇</span></div>
+        <div class="stat"><b>18</b><span>常驻妖精角色设定</span></div>
+        <div class="stat"><b>46万</b><span>累计阅读人次（站内统计）</span></div>
+        <div class="stat"><b>92%</b><span>读者追更留存率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 作品库 -->
+  <section id="works" aria-labelledby="works-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">作品库</span>
+        <h2 id="works-h">按题材挑选你想读的五一妖精漫画</h2>
+        <p>作品分为“城市奇遇”“老街旧梦”“校园轻喜剧”“节气短篇”四个方向，点击标签可即时筛选。所有条目均可点击进入作品详情页查看完整简介与更新状态。</p>
+      </div>
+      <div class="filters" role="group" aria-label="作品标签筛选">
+        <button type="button" aria-pressed="true" data-filter="all">全部</button>
+        <button type="button" aria-pressed="false" data-filter="urban">城市奇遇</button>
+        <button type="button" aria-pressed="false" data-filter="old">老街旧梦</button>
+        <button type="button" aria-pressed="false" data-filter="school">校园轻喜剧</button>
+        <button type="button" aria-pressed="false" data-filter="season">节气短篇</button>
+      </div>
+      <div class="grid grid-3" id="workGrid">
+        <article class="card" data-tag="urban">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="五一妖精漫画《夜班便利店》插画，雨夜城市与暖光便利店" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>夜班便利店</h3>
+            <p>狸猫妖精在 24 小时便利店打工，专为深夜进店的客人兑换“明天再来一次”的勇气。主连载，已更新至第 34 话。</p>
+            <div class="card-meta"><span class="chip">连载中</span><span>都市 / 治愈</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="old">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="五一妖精漫画《青瓦巷的房客》插画，雾气中的老街屋顶与灯笼" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>青瓦巷的房客</h3>
+            <p>守护老宅三百年的屋脊兽妖精，迎来了第一位人类租客。一句“房租可以先欠着”，让旧时光重新有了声音。已完结，共 22 话。</p>
+            <div class="card-meta"><span class="chip ok">已完结</span><span>老街 / 情感</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="school">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80" alt="五一妖精漫画《妖精同桌使用说明》插画，教室窗边的空课桌与阳光" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>妖精同桌使用说明</h3>
+            <p>转学第一天，同桌是只不会隐身的蒲公英妖精。轻喜剧单元故事，每话独立成篇，适合课间十分钟阅读。</p>
+            <div class="card-meta"><span class="chip">连载中</span><span>校园 / 轻喜剧</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="season">
+          <img src="https://images.unsplash.com/photo-1501973801540-537f08ccae7b?auto=format&fit=crop&w=800&q=80" alt="五一妖精漫画《立夏的雨》插画，夏季雨后的青绿山野与远山" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>立夏的雨</h3>
+            <p>节气短篇系列第一弹：雨师小妖弄错了降雨时间，却意外让两个陌生人在屋檐下结识。单话完结，配作者手记。</p>
+            <div class="card-meta"><span class="chip ok">单话完结</span><span>节气 / 奇遇</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="urban">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=800&q=80" alt="五一妖精漫画《天台收信人》插画，高楼天台与黄昏城市天际线" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>天台收信人</h3>
+            <p>一只收集城市未寄出信件的纸鸢妖精，帮助人类找回那些“没来得及说出口”的话。中篇，共 12 话。</p>
+            <div class="card-meta"><span class="chip ok">已完结</span><span>都市 / 群像</span></div>
+          </div>
+        </article>
+        <article class="card" data-tag="old">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="五一妖精漫画《渡口无妖》插画，清晨渡口与薄雾水面" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <h3>渡口无妖</h3>
+            <p>摆渡人妖精守着一条早已废弃的河，直到有人执意要过河去寻找旧日灯火。连载中，更新至第 9 话。</p>
+            <div class="card-meta"><span class="chip">连载中</span><span>古镇 / 悬疑</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">当前筛选下暂无作品，可切换其他标签查看。</p>
+    </div>
+  </section>
+
+  <!-- 世界观 -->
+  <section id="world" aria-labelledby="world-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">世界观</span>
+        <h2 id="world-h">妖精不住深山，它们住在城市的缝隙里</h2>
+        <p>五一妖精漫画的世界观建立在一条简单的设定上：当一种日常情绪被反复惦记，就会在城市的缝隙里凝成妖精。因此妖精不神秘、不遥远，它们可能是你楼下的保安、地铁口的卖花人，或者你自己在某个夜晚的影子。</p>
+      </div>
+      <div class="grid grid-2" style="align-items:start;">
+        <div>
+          <h3>三条基本规则</h3>
+          <div class="timeline">
+            <div class="tl">
+              <b>规则一 · 情绪为形</b>
+              <p>妖精的形态由诞生时的情绪决定。想念化成纸鸢，犹豫化成雾，所以同一只妖精在不同人眼里可能长得不一样。</p>
+            </div>
+            <div class="tl">
+              <b>规则二 · 契约平等</b>
+              <p>妖精与人类之间只能缔结“交换”，不能强迫。故事里的每一次帮助，都要求人类付出等价的行动，比如一句道歉、一次回电。</p>
+            </div>
+            <div class="tl">
+              <b>规则三 · 遗忘即散</b>
+              <p>当妖精被所有人忘记，它会散成一阵风。因此五一妖精漫画反复书写“被记得”这件事，它是角色行动的核心驱动力。</p>
+            </div>
+          </div>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt="五一妖精漫画世界观参考：城市边缘的树林光影，象征妖精栖居的缝隙空间" loading="lazy" width="900" height="600" style="border-radius:20px;box-shadow:var(--shadow);">
+          <div class="card" style="margin-top:1.2rem;">
+            <div class="card-body">
+              <h3>常见疑问：妖精题材会不会太幼稚</h3>
+              <p>编辑部的回答是：妖精只是叙事容器。我们关心的是租房的疲惫、家人生病的无措、喜欢却不敢说的犹豫，这些情绪换上妖精的外壳反而更容易被看见。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者 -->
+  <section id="authors" aria-labelledby="authors-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">创作者</span>
+        <h2 id="authors-h">一支小而稳定的五一妖精漫画创作团队</h2>
+        <p>团队坚持“编剧先行、画手深耕”的协作方式，每部作品在正式分镜之前，都会完成完整剧本与人物小传，避免长线连载中常见的角色失真。</p>
+      </div>
+      <div class="people">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=80" alt="五一妖精漫画主编林知遥的人物形象照，负责选题与剧本统筹" loading="lazy" width="200" height="200">
+          <span class="role">主编 / 编剧</span>
+          <h3>林知遥</h3>
+          <p>负责《夜班便利店》《天台收信人》剧本。擅长把城市观察写进对白，坚持每话必须留下一个可以呼吸的静帧。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=80" alt="五一妖精漫画主笔周止的人物形象照，负责分镜与线稿" loading="lazy" width="200" height="200">
+          <span class="role">主笔 / 分镜</span>
+          <h3>周止</h3>
+          <p>《青瓦巷的房客》《渡口无妖》主笔。喜欢用大面积留白与逆光，认为“不画满”才是妖精故事该有的分寸感。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=80" alt="五一妖精漫画色彩设计许南汐的人物形象照，负责上色与视觉风格" loading="lazy" width="200" height="200">
+          <span class="role">色彩 / 视觉</span>
+          <h3>许南汐</h3>
+          <p>为不同作品建立独立色板，节气短篇采用低饱和四季色，都市连载则以夜间霓虹与暖灯对撞，形成稳定的辨识度。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 动态 -->
+  <section id="news" aria-labelledby="news-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">最新动态</span>
+        <h2 id="news-h">五一妖精漫画近期更新与活动</h2>
+        <p>以下为编辑部公开发布的更新记录与读者活动，点击标题可展开详细说明。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="list">
+          <div class="item">
+            <img src="https://images.unsplash.com/photo-1519791883288-dc8bd696e667?auto=format&fit=crop&w=300&q=80" alt="五一妖精漫画更新公告配图，夜晚台灯下的书页" loading="lazy" width="300" height="300">
+            <div>
+              <p class="ititle">《夜班便利店》第 34 话上线</p>
+              <p class="itxt">本次更新首次揭露店长的妖精形态，狸猫尾巴的秘密与二十年前的旧订单有关。</p>
+            </div>
+            <span class="badge">12 月 1 日</span>
+          </div>
+          <div class="item">
+            <img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=300&q=80" alt="五一妖精漫画读者信活动配图，纸笔与信件" loading="lazy" width="300" height="300">
+            <div>
+              <p class="ititle">“写给妖精的一封信”读者征集</p>
+              <p class="itxt">入选来信将改编为节气短篇分镜，作者署名保留，征集截止至 12 月 20 日。</p>
+            </div>
+            <span class="badge ok">活动</span>
+          </div>
+          <div class="item">
+            <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?auto=format&fit=crop&w=300&q=80" alt="五一妖精漫画线下书展配图，书架与读者翻阅漫画" loading="lazy" width="300" height="300">
+            <div>
+              <p class="ititle">冬季独立漫画展参展确认</p>
+              <p class="itxt">现场将首发《渡口无妖》限定分镜集，并设置妖精角色盖章台与作者签绘时段。</p>
+            </div>
+            <span class="badge">12 月 14 日</span>
+          </div>
+        </div>
+        <div class="card" style="justify-content:center;padding:1.8rem;">
+          <h3>编辑部说明</h3>
+          <p style="color:var(--ink-soft);">五一妖精漫画不设强制付费章节，也不在正文中插入弹窗广告。团队的主要收入来自单行本、周边与线下活动，因此可以较从容地维持更新节奏。若你愿意支持，最好的方式是读完作品后留下具体评论——它们会被编剧组整理进下一期创作笔记。</p>
+          <p style="color:var(--ink-soft);">关于版权：所有角色形象与故事文本归五一妖精漫画工作室所有，转载与二次创作请先通过站内投稿入口联系，说明用途与范围，我们通常会在三个工作日内回复。</p>
+          <div class="card-meta"><span class="chip">公开透明</span><span class="chip">读者优先</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问题</span>
+        <h2 id="faq-h">关于五一妖精漫画，读者最常问的几件事</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">五一妖精漫画可以在哪里阅读？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>全部作品均在本站作品库同步上线，移动端支持竖屏连续阅读，桌面端提供双页模式。订阅号与视频平台仅发布更新通知与创作花絮，不提供完整章节。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">更新频率是怎样的？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主连载《夜班便利店》每周二、周五更新；《妖精同桌使用说明》每周日更新；短篇合集每月一期。节假日会有调整，具体以动态栏目公告为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">是否可以投稿自己的妖精故事？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>欢迎。请通过页面底部的投稿入口提交故事大纲与样稿，注明是否已有完整分镜。编辑部会评估题材契合度与完成度，通过后会与你约定稿酬与署名方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“五一”这个名字有什么特别含义？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>既是团队成立的纪念日，也代表五个一：一组角色、一段日常、一次相遇、一个秘密、一句好好生活。我们希望在快节奏的生活里，为读者保留一段可以慢下来的阅读时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品适合什么年龄的读者？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>整体定位为青年向，内容以都市生活与情感治愈为主，不含血腥与成人向情节。初中以上读者可以独立阅读，低龄读者建议家长陪同讨论故事中的离别主题。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-h">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="cta-h">和五一妖精漫画一起，把日常写成故事</h2>
+          <p>如果你也相信城市里藏着未被命名的温柔，欢迎加入我们的读者共创计划，或投递你自己的妖精故事。</p>
+          <div style="display:flex;gap:.8rem;flex-wrap:wrap;">
+            <button class="btn btn-white" id="submitBtn">投稿入口</button>
+            <button class="btn btn-ghost" id="likeBtn" aria-pressed="false" style="background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.4);">👍 点赞 <span id="likeCount">1286</span></button>
+          </div>
+        </div>
+        <ul>
+          <li>投稿需为原创，未在其他平台完整发布</li>
+          <li>故事长度建议 16 页以上，附 300 字梗概</li>
+          <li>通过初筛后会收到编辑部修改意见</li>
+          <li>所有合作均签署书面授权，权益透明</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>五一妖精漫画</h4>
+        <p style="font-size:.9rem;margin:0;">都市奇幻原创国漫品牌，以妖精视角书写普通人的日常与情绪。愿每一个忙碌的人，都能在故事里歇一歇脚。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#works">作品库</a></li>
+          <li><a href="#world">世界观设定</a></li>
+          <li><a href="#authors">创作者团队</a></li>
+          <li><a href="#news">最新动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#works">更新日历</a></li>
+          <li><a href="#news">读者共创计划</a></li>
+          <li><a href="#about">品牌介绍</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>合作邮箱：hello@wuyiyaojing.example</li>
+          <li>投稿咨询：submit@wuyiyaojing.example</li>
+          <li>工作时间：周一至周五 10:00–18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2021–2026 五一妖精漫画 版权所有</span>
+      <span>本页作品与人物为品牌原创设定，未经授权请勿商用转载</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿入口</h3>
+    <p>请填写故事梗概与联系方式，编辑部会在三个工作日内回复。所有投稿须为原创内容。</p>
+    <label for="mName">作者署名</label>
+    <input id="mName" type="text" placeholder="例如：林间小妖">
+    <label for="mMail">联系邮箱</label>
+    <input id="mMail" type="email" placeholder="you@example.com">
+    <label for="mText">故事梗概</label>
+    <textarea id="mText" rows="4" placeholder="用 300 字以内说明你的妖精故事"></textarea>
+    <button class="btn btn-primary" id="modalSend">提交投稿</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var nav=document.getElementById('mainnav');
+  burger.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+        burger.textContent='☰ 菜单';
+      }
+      nav.querySelectorAll('a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  var fav=document.getElementById('favBtn');
+  fav.addEventListener('click',function(){
+    var on=fav.getAttribute('aria-pressed')==='true';
+    fav.setAttribute('aria-pressed',on?'false':'true');
+    fav.textContent=on?'♡ 收藏本站':'♥ 已收藏';
+    showToast(on?'已取消收藏':'已收藏五一妖精漫画');
+  });
+
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，欢迎分享');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      showToast('当前浏览器不支持自动复制，请手动复制');
+    }
+  });
+
+  var like=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  like.addEventListener('click',function(){
+    var on=like.getAttribute('aria-pressed')==='true';
+    var n=parseInt(likeCount.textContent,10);
+    like.setAttribute('aria-pressed',on?'false':'true');
+    likeCount.textContent=on?(n-1):(n+1);
+    showToast(on?'已取消点赞':'感谢点赞，编辑部收到啦');
+  });
+
+  var emptyHint=document.getElementById('emptyHint');
+  var filterBtns=document.querySelectorAll('.filters button');
+  var cards=document.querySelectorAll('#workGrid .card');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.setAttribute('aria-pressed','false');});
+      btn.setAttribute('aria-pressed','true');
+      var f=btn.getAttribute('data-filter');
+      var visible=0;
+      cards.forEach(function(c){
+        var show=(f==='all'||c.getAttribute('data-tag')===f);
+        c.style.display=show?'flex':'none';
+        if(show)visible++;
+      });
+      emptyHint.style.display=visible?'none':'block';
+    });
+  });
+
+  var search=document.getElementById('siteSearch');
+  search.addEventListener('input',function(){
+    var q=search.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(c){
+      var txt=c.textContent.toLowerCase();
+      var show=!q||txt.indexOf(q)>-1;
+      c.style.display=show?'flex':'none';
+      if(show)visible++;
+    });
+    emptyHint.textContent=q?('没有找到与“'+search.value+'”相关的作品，试试“夜班”“老街”或“节气”。'):'当前筛选下暂无作品，可切换其他标签查看。';
+    emptyHint.style.display=visible?'none':'block';
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var expanded=q.getAttribute('aria-expanded')==='true';
+      q.setAttribute('aria-expanded',expanded?'false':'true');
+      var panel=q.nextElementSibling;
+      panel.style.maxHeight=expanded?'0px':panel.scrollHeight+'px';
+    });
+  });
+
+  var modal=document.getElementById('modal');
+  function openModal(){modal.classList.add('open');document.getElementById('mName').focus();}
+  function closeModal(){modal.classList.remove('open');}
+  document.getElementById('submitBtn').addEventListener('click',openModal);
+  document.getElementById('modalClose').addEventListener('click',closeModal);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+  document.getElementById('modalSend').addEventListener('click',function(){
+    var name=document.getElementById('mName').value.trim();
+    var mail=document.getElementById('mMail').value.trim();
+    if(!name||!mail){showToast('请填写署名与邮箱后再提交');return;}
+    closeModal();
+    showToast('投稿已提交，感谢你分享妖精故事');
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
